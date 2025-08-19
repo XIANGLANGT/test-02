@@ -1,0 +1,21 @@
+# Visual Studio
+[Bb]in/
+[Oo]bj/
+.vs/
+*.user
+*.suo
+*.cache
+
+# 编译输出
+*.exe
+*.dll
+*.pdb
+
+# SQL Server
+*.mdf
+*.ldf
+*.bak
+
+# Web 相关
+node_modules/
+bower_components/

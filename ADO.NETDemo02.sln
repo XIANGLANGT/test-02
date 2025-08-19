@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+VisualStudioVersion = 15.0.36001.139
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WFDemo", "WFDemo\WFDemo.csproj", "{4F0FF96A-027F-4840-98A0-B6401330D91D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ADO.NETDemo02", "ADO.NETDemo02\ADO.NETDemo02.csproj", "{FE9CBAF0-09A3-4C60-AEAD-1D8860F4F172}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WEBDemo", "WEBDemo\WEBDemo.csproj", "{50395963-E79C-4521-8FB8-0A626D918A7F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4F0FF96A-027F-4840-98A0-B6401330D91D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4F0FF96A-027F-4840-98A0-B6401330D91D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4F0FF96A-027F-4840-98A0-B6401330D91D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4F0FF96A-027F-4840-98A0-B6401330D91D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FE9CBAF0-09A3-4C60-AEAD-1D8860F4F172}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FE9CBAF0-09A3-4C60-AEAD-1D8860F4F172}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FE9CBAF0-09A3-4C60-AEAD-1D8860F4F172}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FE9CBAF0-09A3-4C60-AEAD-1D8860F4F172}.Release|Any CPU.Build.0 = Release|Any CPU
+		{50395963-E79C-4521-8FB8-0A626D918A7F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{50395963-E79C-4521-8FB8-0A626D918A7F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{50395963-E79C-4521-8FB8-0A626D918A7F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{50395963-E79C-4521-8FB8-0A626D918A7F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {AD782E10-CD90-494E-B012-F2F8D358929B}
+	EndGlobalSection
+EndGlobal
